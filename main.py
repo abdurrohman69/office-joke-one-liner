@@ -6,7 +6,7 @@ Writes the entry line to /output/entry.txt.
 
 import os
 
-JOKE = "The office thermostat only has two settings, Arctic and sauna, so HR added 'dressing in layers' to our list of core competencies."
+JOKE = "I labelled my lunch with my name and a fake HR case number, and by 12:40 the thief had eaten it, washed the box, and left a note saying 'great seasoning.'"
 
 
 def main() -> None:
